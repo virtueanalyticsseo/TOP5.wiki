@@ -19,6 +19,7 @@ Letters of recommendation are key components of your application. Start building
 Balancing academics, extracurriculars, and personal commitments requires strong time management. Use your junior year to practice these skills by setting priorities, tracking deadlines, and avoiding procrastination. These skills will not only help you succeed but can also be a valuable addition to your [effective resume](https://top5colleges.us/how-to-use-junior-high-school-for-college-prep/) under personal strengths.
 ### 8. Participate in Summer College Programs
 Many colleges offer summer programs for high school students. These programs provide firsthand experience with college-level academics and campus life. Some even offer college credits, making them an excellent addition to your [effective resume](https://top5colleges.us/how-to-use-junior-high-school-for-college-prep/) while helping you explore potential majors.
+
 ![How to use your junior high year for college preparation](https://top5colleges.us/wp-content/uploads/2025/01/How-to-Use-Your-Junior-High-School-for-College-Preparation-1.webp)
 
 ## Conclusion
